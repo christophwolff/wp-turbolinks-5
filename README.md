@@ -1,3 +1,5 @@
+
+
 #WP Turbolinks 5
 A small Plugin to activate Turbolinks in your WordPress Frontend.
 
@@ -13,6 +15,4 @@ Features
 
 Known Issues
 --
-- 🐞The WP Adminbar ist not compatible yet. Turbolinks only gets activated when you are **not** logged in. So to speak, if you are a normal visitor.
-
-
+- 🐞The WP Adminbar is not compatible yet. Turbolinks only gets activated when you are **not** logged in. So to speak, if you are a normal visitor.
